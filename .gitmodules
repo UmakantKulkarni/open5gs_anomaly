@@ -1,0 +1,3 @@
+[submodule "data/open5gs_source_code"]
+	path = data/open5gs_source_code
+	url = https://github.com/open5gs/open5gs.git
