@@ -190,7 +190,7 @@ This gives a smaller but representative anomaly set.
 
 ## Citation
 
-If you use this tool, please cite our paper:
+If you use this tool, we request you to please cite our paper:
 
 **Plain text (ACM-style):**  
 Umakant Kulkarni, and Sonia Fahmy. 2026. *Janus: A Dual-Mask Attention Transformer for Log-based Anomaly Detection in Cellular Networks*. **Proceedings of the ACM on Measurement and Analysis of Computing Systems** 10, 1, Article 14 (March 2026), 36 pages. https://doi.org/10.1145/3788096
